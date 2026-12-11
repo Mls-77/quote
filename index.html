@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote or Joke Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tabs" role="group" aria-label="Choose type">
+  <button id="tabQuote" aria-pressed="true">Quotes</button>
+  <button id="tabJoke" aria-pressed="false">Jokes</button>
+</div>
+
+<main>
+  <p id="text">Loading...</p>
+  <div id="sub"></div>
+  <div id="punch" hidden></div>
+  <div class="actions">
+    <button id="next">New quote</button>
+    <button id="copy" class="ghost">Copy</button>
+  </div>
+  <div id="status" role="status"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

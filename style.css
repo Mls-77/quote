@@ -1,0 +1,19 @@
+:root { --bg: #2f2a8c; --ink: #ffffff; --soft: #c9c6f5; --panel: #ffffff; --panel-ink: #2f2a8c; --pop: #ffc83d; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+  padding: 28px 16px; background: var(--bg); color: var(--ink);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+.tabs { display: inline-flex; background: rgba(255,255,255,.14); border-radius: 999px; padding: 4px; }
+.tabs button { border: 0; background: transparent; color: var(--ink); font-size: 1rem; font-weight: 600; padding: 10px 22px; border-radius: 999px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--pop); color: #2a2200; }
+button:focus-visible { outline: 3px solid var(--pop); outline-offset: 3px; }
+main { flex: 1; width: 100%; max-width: 720px; display: flex; flex-direction: column; justify-content: center; }
+#text { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.7rem, 5vw, 2.8rem); line-height: 1.25; margin: 0; }
+#sub { margin-top: 18px; font-size: 1.1rem; color: var(--soft); }
+#punch { font-family: Georgia, serif; font-size: clamp(1.4rem, 4vw, 2.2rem); margin-top: 18px; color: var(--pop); }
+.actions { display: flex; gap: 10px; margin-top: 32px; flex-wrap: wrap; }
+.actions button { font-size: 1rem; font-weight: 700; padding: 12px 22px; border: 0; border-radius: 10px; cursor: pointer; background: var(--panel); color: var(--panel-ink); }
+.actions button.ghost { background: transparent; color: var(--ink); border: 2px solid var(--soft); }
+#status { min-height: 1.4em; margin-top: 14px; color: var(--soft); }
